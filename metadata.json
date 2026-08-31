@@ -1,0 +1,6 @@
+{
+  "name": "Viral Clips AI",
+  "description": "A fully functional AI video editing app that analyzes videos to find viral moments and automatically trims and captions them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
